@@ -25,7 +25,7 @@ function HourlyTemprature({ data }: HourlyTempratureProps) {
   return (
     <div className="grid gap-6 bg-[#190d05]/[0.1] hover:bg-[#190d05]/[0.3] p-4 rounded-lg hover:shadow shadow-white transition duration-300">
       <div className="text-white capitalize text-2xl font-semibold">
-        Today's Temprature
+        Today&apos;s Temprature
       </div>
       <ResponsiveContainer width="100%" height="100%">
         <LineChart data={chartData}>
